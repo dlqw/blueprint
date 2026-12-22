@@ -253,7 +253,7 @@ test.describe("desktop layout smoke", () => {
         },
         {
           name: "Very Long Blueprint Solution Name For Layout Debugging",
-          path: "D:\\Users\\rdququ\\Documents\\Blueprint Projects\\A very long nested folder name\\Another long folder\\Solution.bsln",
+          path: "D:\\Users\\example-user\\Documents\\Blueprint Projects\\A very long nested folder name\\Another long folder\\Solution.bsln",
           projects: []
         },
         {
